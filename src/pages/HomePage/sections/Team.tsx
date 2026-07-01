@@ -13,7 +13,7 @@ export default function TeamSection(): React.JSX.Element {
         tag="Ekibimiz"
         title="Uzman Danışman Kadrosu"
         description="Gayrimenkul sektörünün öncü isimleri."
-        groups={[{"title":"Gayrimenkul Ekibi","members":[{"description":"Hatay genelinde profesyonel çözüm ortağınız.","role":"Gayrimenkul Danışmanı","name":"Özge Tahiroğlu","imageSrc":""},{"role":"Gayrimenkul Danışmanı","description":"Hatay genelinde profesyonel çözüm ortağınız.","name":"Mehmet Emin Nuh","imageSrc":""}]}]}
+        groups={[{"title":"Gayrimenkul Ekibi","members":[{"detail":"Hatay genelinde profesyonel çözüm ortağınız.","role":"Gayrimenkul Danışmanı","name":"Özge Tahiroğlu","imageSrc":""},{"role":"Gayrimenkul Danışmanı","detail":"Hatay genelinde profesyonel çözüm ortağınız.","name":"Mehmet Emin Nuh","imageSrc":""}]}]}
         textAnimation="fade-blur"
       />
         </SectionErrorBoundary>
