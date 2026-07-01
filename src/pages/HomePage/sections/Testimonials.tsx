@@ -17,7 +17,7 @@ export default function TestimonialsSection(): React.JSX.Element {
             {
               name: "Ahmet K.",          role: "Ev Sahibi",          quote: "Yeni evimizi çok kısa sürede bulduk. Sürecin başından sonuna kadar bizimle ilgilendiler.",          imageSrc: "http://img.b2bpic.net/free-photo/receiving-keys-happy-couple-together-their-new-house-conception-moving_146671-16174.jpg"},
             {
-              name: "Elif T.",          role: "Dükkân Sahibi",          quote: "Dükkân kiralama sürecimiz beklediğimizden çok daha hızlı tamamlandı. Bölgeye gerçekten hâkimler.",          imageSrc: "http://img.b2bpic.net/free-photo/multiracial-family-getting-home-consultation-choosig-colors-floor_1157-47964.jpg"},
+              name: "Elif T.",          role: "Dükkân Sahibi",          quote: "Dükkân kiralama sürecimiz beklediğimizden çok daha hızlı tamamlandı. Bölgeye gerçekten hâkimler.",          imageSrc: "https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1782912935002-r7hw0zz2.jpg"},
             {
               name: "Mehmet A.",          role: "Yatırımcı",          quote: "Evim için güvenilir kiracı bulmaları en büyük avantaj oldu. DASK hediyesi de güzel bir jestti.",          imageSrc: "https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1782912782651-rwu8gnzz.jpg"},
             {
