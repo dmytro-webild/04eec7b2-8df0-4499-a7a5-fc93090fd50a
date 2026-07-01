@@ -27,7 +27,7 @@ export default function Layout() {
       <SectionErrorBoundary name="navbar">
         <NavbarFloatingLogo
       logo="NEXTGEN Realty"
-      logoImageSrc="https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1782907051170-bqe7k763.png"
+      logoImageSrc="https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1782908301703-826c8e0o.png"
       ctaButton={{
         text: "İletişime Geç",        href: "#contact"}}
      navItems={navItems} />
