@@ -18,13 +18,9 @@ export default function HomePage() {
       title="Hatay'ın Güvenilir Gayrimenkul Danışmanı"
       description="Antakya ve Defne başta olmak üzere Hatay genelinde satılık ve kiralık daire, iş yeri ve arsa çözümleri sunuyoruz. Güçlü portföyümüzle hayalinizdeki gayrimenkule güvenle ulaşın."
       primaryButton={{
-        text: "Portföyü İncele",
-        href: "#features",
-      }}
+        text: "Portföyü İncele",        href: "#features"}}
       secondaryButton={{
-        text: "Bize Ulaşın",
-        href: "#contact",
-      }}
+        text: "Bize Ulaşın",        href: "#contact"}}
       imageSrc="http://img.b2bpic.net/free-photo/real-estate-office-scene_23-2147653306.jpg"
       textAnimation="slide-up"
     />
@@ -48,23 +44,11 @@ export default function HomePage() {
       description="Hatay gayrimenkul piyasasında deneyim ve güven."
       metrics={[
         {
-          value: "4+",
-          title: "Yıllık Deneyim",
-          description: "Sektörde uzmanlaşmış bilgi birikimi.",
-          imageSrc: "http://img.b2bpic.net/free-photo/cheerful-beautiful-middle-aged-gray-haired-female-architect-wearing-eyeglasses-smiling-gesturing-while-sitting-front-computer-feeling-happy-as-she-finished-working-big-project_344912-1638.jpg",
-        },
+          value: "4+",          title: "Yıllık Deneyim",          description: "Sektörde uzmanlaşmış bilgi birikimi.",          imageSrc: "http://img.b2bpic.net/free-photo/cheerful-beautiful-middle-aged-gray-haired-female-architect-wearing-eyeglasses-smiling-gesturing-while-sitting-front-computer-feeling-happy-as-she-finished-working-big-project_344912-1638.jpg"},
         {
-          value: "500+",
-          title: "Başarılı İşlem",
-          description: "Memnuniyet odaklı danışmanlık süreci.",
-          imageSrc: "http://img.b2bpic.net/free-photo/real-estate-agents-business-meeting_23-2147650184.jpg",
-        },
+          value: "500+",          title: "Başarılı İşlem",          description: "Memnuniyet odaklı danışmanlık süreci.",          imageSrc: "http://img.b2bpic.net/free-photo/real-estate-agents-business-meeting_23-2147650184.jpg"},
         {
-          value: "98%",
-          title: "Müşteri Memnuniyeti",
-          description: "Güveniniz bizim en büyük ödülümüz.",
-          imageSrc: "http://img.b2bpic.net/free-photo/arab-business-worker-chatting-with-coworker-using-smartphone_482257-78117.jpg",
-        },
+          value: "98%",          title: "Müşteri Memnuniyeti",          description: "Güveniniz bizim en büyük ödülümüz.",          imageSrc: "http://img.b2bpic.net/free-photo/arab-business-worker-chatting-with-coworker-using-smartphone_482257-78117.jpg"},
       ]}
       textAnimation="slide-up"
     />
@@ -78,16 +62,9 @@ export default function HomePage() {
       title="Avantajlarınız"
       description="Profesyonel hizmet ve özel çözümler."
       negativeItems={[
-        "Sıradan emlak ilanları",
-        "Yavaş geri dönüşler",
-        "Güvensiz süreçler",
-      ]}
+        "Sıradan emlak ilanları",        "Yavaş geri dönüşler",        "Güvensiz süreçler"]}
       positiveItems={[
-        "Antakya ve Defne uzmanlığı",
-        "Güvenilir kiracı seçimi",
-        "DASK Hediye Kampanyası",
-        "İşlek cadde dükkânları",
-      ]}
+        "Antakya ve Defne uzmanlığı",        "Güvenilir kiracı seçimi",        "DASK Hediye Kampanyası",        "İşlek cadde dükkânları"]}
       textAnimation="fade"
     />
     </SectionErrorBoundary>
@@ -101,21 +78,10 @@ export default function HomePage() {
       description="Evini bizim aracılığımızla kiraya veren müşterilerimize özel."
       plans={[
         {
-          tag: "Popüler",
-          price: "Hediye",
-          period: "Kampanya",
-          description: "Güvenilir kiracı seçimi ve sigorta desteği.",
-          primaryButton: {
-            text: "Hemen Başvur",
-            href: "#contact",
-          },
-          featuresTitle: "Neler Dahil?",
-          features: [
-            "Profesyonel danışmanlık",
-            "Kiracı doğrulama",
-            "DASK Sigortası Hediye",
-            "Sözleşme yönetimi",
-          ],
+          tag: "Popüler",          price: "Hediye",          period: "Kampanya",          description: "Güvenilir kiracı seçimi ve sigorta desteği.",          primaryButton: {
+            text: "Hemen Başvur",            href: "#contact"},
+          featuresTitle: "Neler Dahil?",          features: [
+            "Profesyonel danışmanlık",            "Kiracı doğrulama",            "DASK Sigortası Hediye",            "Sözleşme yönetimi"],
         },
       ]}
       textAnimation="slide-up"
@@ -130,17 +96,10 @@ export default function HomePage() {
       title="Uzman Danışman Kadrosu"
       groups={[
         {
-          title: "Yönetim ve Danışmanlık",
-          members: [
+          title: "Yönetim ve Danışmanlık",          members: [
             {
-              name: "NEXTGEN Realty",
-              role: "Gayrimenkul Ekibi",
-              detail: "Hatay genelinde profesyonel çözüm ortağınız.",
-              imageSrc: "http://img.b2bpic.net/free-photo/pretty-excited-girl-cozy-sweater-joyfully-showing-thumb-up-gesture-blue-background_574295-3850.jpg",
-            },
+              name: "NEXTGEN Realty",              role: "Gayrimenkul Ekibi",              detail: "Hatay genelinde profesyonel çözüm ortağınız.",              imageSrc: "https://storage.googleapis.com/webild/default/no-image.jpg?id=wyxzpn"},
           ],
-          imageSrc: "https://storage.googleapis.com/webild/default/no-image.jpg?id=wyxzpn&_wi=1",
-          imageAlt: "happy client portrait young man",
         },
       ]}
       textAnimation="fade-blur"
@@ -153,37 +112,18 @@ export default function HomePage() {
           <TestimonialMarqueeCards
       tag="Referanslarımız"
       title="Müşterilerimiz Ne Diyor?"
+      description="Müşterilerimizin deneyimleri."
       testimonials={[
         {
-          name: "Ahmet K.",
-          role: "Ev Sahibi",
-          quote: "Yeni evimizi çok kısa sürede bulduk. Sürecin başından sonuna kadar bizimle ilgilendiler.",
-          imageSrc: "http://img.b2bpic.net/free-photo/receiving-keys-happy-couple-together-their-new-house-conception-moving_146671-16174.jpg",
-        },
+          name: "Ahmet K.",          role: "Ev Sahibi",          quote: "Yeni evimizi çok kısa sürede bulduk. Sürecin başından sonuna kadar bizimle ilgilendiler.",          imageSrc: "http://img.b2bpic.net/free-photo/receiving-keys-happy-couple-together-their-new-house-conception-moving_146671-16174.jpg"},
         {
-          name: "Elif T.",
-          role: "Dükkân Sahibi",
-          quote: "Dükkân kiralama sürecimiz beklediğimizden çok daha hızlı tamamlandı. Bölgeye gerçekten hâkimler.",
-          imageSrc: "http://img.b2bpic.net/free-photo/multiracial-family-getting-home-consultation-choosig-colors-floor_1157-47964.jpg",
-        },
+          name: "Elif T.",          role: "Dükkân Sahibi",          quote: "Dükkân kiralama sürecimiz beklediğimizden çok daha hızlı tamamlandı. Bölgeye gerçekten hâkimler.",          imageSrc: "http://img.b2bpic.net/free-photo/multiracial-family-getting-home-consultation-choosig-colors-floor_1157-47964.jpg"},
         {
-          name: "Mehmet A.",
-          role: "Yatırımcı",
-          quote: "Evim için güvenilir kiracı bulmaları en büyük avantaj oldu. DASK hediyesi de güzel bir jestti.",
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-businesswoman-her-coworkers-clapping-hands-meeting-office_637285-207.jpg",
-        },
+          name: "Mehmet A.",          role: "Yatırımcı",          quote: "Evim için güvenilir kiracı bulmaları en büyük avantaj oldu. DASK hediyesi de güzel bir jestti.",          imageSrc: "http://img.b2bpic.net/free-photo/happy-businesswoman-her-coworkers-clapping-hands-meeting-office_637285-207.jpg"},
         {
-          name: "Seda Y.",
-          role: "Yatırımcı",
-          quote: "Antakya'da yatırım yapmak isteyen herkese tavsiye ederim. Portföyleri oldukça geniş.",
-          imageSrc: "http://img.b2bpic.net/free-photo/blond-businessman-happy-expression_1194-3864.jpg",
-        },
+          name: "Seda Y.",          role: "Yatırımcı",          quote: "Antakya'da yatırım yapmak isteyen herkese tavsiye ederim. Portföyleri oldukça geniş.",          imageSrc: "http://img.b2bpic.net/free-photo/blond-businessman-happy-expression_1194-3864.jpg"},
         {
-          name: "Murat D.",
-          role: "Alıcı",
-          quote: "İlk kez ev satın aldığımız için çok soru sorduk ama her aşamada sabırla yardımcı oldular.",
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-handsome-man-looking-camera_23-2147891187.jpg",
-        },
+          name: "Murat D.",          role: "Alıcı",          quote: "İlk kez ev satın aldığımız için çok soru sorduk ama her aşamada sabırla yardımcı oldular.",          imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-handsome-man-looking-camera_23-2147891187.jpg"},
       ]}
       textAnimation="slide-up"
     />
@@ -196,13 +136,9 @@ export default function HomePage() {
       tag="İletişim"
       text="Antakya 75. Yıl Bulvarı'ndaki ofisimizden Hatay'ın her yerine hizmet veriyoruz. Bizimle iletişime geçin."
       primaryButton={{
-        text: "WhatsApp'tan Yaz",
-        href: "https://wa.me/905xxxxxxxxx",
-      }}
+        text: "WhatsApp'tan Yaz",        href: "https://wa.me/905xxxxxxxxx"}}
       secondaryButton={{
-        text: "Instagram'a Git",
-        href: "https://www.instagram.com/nextgenrealtytr/",
-      }}
+        text: "Instagram'a Git",        href: "https://www.instagram.com/nextgenrealtytr/"}}
       textAnimation="fade-blur"
     />
     </SectionErrorBoundary>
