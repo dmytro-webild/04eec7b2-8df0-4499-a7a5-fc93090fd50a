@@ -21,7 +21,7 @@ export default function TestimonialsSection(): React.JSX.Element {
             {
               name: "Mehmet A.",          role: "Yatırımcı",          quote: "Evim için güvenilir kiracı bulmaları en büyük avantaj oldu. DASK hediyesi de güzel bir jestti.",          imageSrc: "https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1782912782651-rwu8gnzz.jpg"},
             {
-              name: "Seda Y.",          role: "Yatırımcı",          quote: "Antakya'da yatırım yapmak isteyen herkese tavsiye ederim. Portföyleri oldukça geniş.",          imageSrc: "http://img.b2bpic.net/free-photo/blond-businessman-happy-expression_1194-3864.jpg"},
+              name: "Seda Y.",          role: "Yatırımcı",          quote: "Antakya'da yatırım yapmak isteyen herkese tavsiye ederim. Portföyleri oldukça geniş.",          imageSrc: "https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1782912814041-2pr0la42.jpg"},
             {
               name: "Murat D.",          role: "Alıcı",          quote: "İlk kez ev satın aldığımız için çok soru sorduk ama her aşamada sabırla yardımcı oldular.",          imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-handsome-man-looking-camera_23-2147891187.jpg"},
           ]}
