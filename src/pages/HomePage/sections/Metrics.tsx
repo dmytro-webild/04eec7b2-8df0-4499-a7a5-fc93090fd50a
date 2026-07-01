@@ -17,7 +17,7 @@ export default function MetricsSection(): React.JSX.Element {
             {
               value: "4+",          title: "Yıllık Deneyim",          description: "Sektörde uzmanlaşmış bilgi birikimi",          imageSrc: "http://img.b2bpic.net/free-photo/cheerful-beautiful-middle-aged-gray-haired-female-architect-wearing-eyeglasses-smiling-gesturing-while-sitting-front-computer-feeling-happy-as-she-finished-working-big-project_344912-1638.jpg"},
             {
-              value: "500+",          title: "Başarılı İşlem",          description: "Memnuniyet odaklı danışmanlık süreci",          imageSrc: "http://img.b2bpic.net/free-photo/real-estate-agents-business-meeting_23-2147650184.jpg"},
+              value: "200+",          title: "Başarılı İşlem",          description: "Memnuniyet odaklı danışmanlık süreci",          imageSrc: "http://img.b2bpic.net/free-photo/real-estate-agents-business-meeting_23-2147650184.jpg"},
             {
               value: "98%",          title: "Müşteri Memnuniyeti",          description: "Güveniniz bizim en büyük ödülümüz",          imageSrc: "https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1782913131605-gdwcn0sy.jpg"},
           ]}
