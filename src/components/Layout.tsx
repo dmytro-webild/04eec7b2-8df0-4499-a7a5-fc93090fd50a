@@ -8,32 +8,16 @@ import { StyleProvider } from "@/components/ui/StyleProvider";
 export default function Layout() {
   const navItems = [
   {
-    "name": "Hakkımızda",
-    "href": "#about"
+    "name": "Hakkımızda",    "href": "#about"
   },
   {
-    "name": "Hizmetlerimiz",
-    "href": "#features"
+    "name": "Hizmetlerimiz",    "href": "#features"
   },
   {
-    "name": "Referanslar",
-    "href": "#testimonials"
+    "name": "Referanslar",    "href": "#testimonials"
   },
   {
-    "name": "İletişim",
-    "href": "#contact"
-  },
-  {
-    "name": "Hero",
-    "href": "#hero"
-  },
-  {
-    "name": "Metrics",
-    "href": "#metrics"
-  },
-  {
-    "name": "Pricing",
-    "href": "#pricing"
+    "name": "İletişim",    "href": "#contact"
   }
 ];
 
@@ -43,10 +27,9 @@ export default function Layout() {
       <SectionErrorBoundary name="navbar">
         <NavbarFloatingLogo
       logo="NEXTGEN Realty"
+      logoImageSrc="https://storage.googleapis.com/webild/default/no-image.jpg?id=wyxzpn"
       ctaButton={{
-        text: "İletişime Geç",
-        href: "#contact",
-      }}
+        text: "İletişime Geç",        href: "#contact"}}
      navItems={navItems} />
       </SectionErrorBoundary>
       <main className="flex-grow">
@@ -57,43 +40,29 @@ export default function Layout() {
       brand="NEXTGEN Realty"
       columns={[
         {
-          title: "Hızlı Erişim",
-          items: [
+          title: "Hızlı Erişim",          items: [
             {
-              label: "Anasayfa",
-              href: "/",
-            },
+              label: "Anasayfa",              href: "/"},
             {
-              label: "Hakkımızda",
-              href: "#about",
-            },
+              label: "Hakkımızda",              href: "#about"},
             {
-              label: "İletişim",
-              href: "#contact",
-            },
+              label: "İletişim",              href: "#contact"},
           ],
         },
         {
-          title: "Sosyal Medya",
-          items: [
+          title: "Sosyal Medya",          items: [
             {
-              label: "Instagram",
-              href: "https://www.instagram.com/nextgenrealtytr/",
-            },
+              label: "Instagram",              href: "https://www.instagram.com/nextgenrealtytr/"},
           ],
         },
       ]}
       copyright="© 2024 NEXTGEN Realty. Tüm Hakları Saklıdır."
-      imageSrc="https://storage.googleapis.com/webild/default/no-image.jpg?id=wyxzpn&_wi=2"
+      imageSrc="https://storage.googleapis.com/webild/default/no-image.jpg?id=wyxzpn"
       links={[
         {
-          label: "Gizlilik Politikası",
-          href: "#",
-        },
+          label: "Gizlilik Politikası",          href: "#"},
         {
-          label: "KVKK Aydınlatma Metni",
-          href: "#",
-        },
+          label: "KVKK Aydınlatma Metni",          href: "#"},
       ]}
     />
       </SectionErrorBoundary>
