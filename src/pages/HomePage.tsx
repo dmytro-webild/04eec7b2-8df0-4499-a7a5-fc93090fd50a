@@ -44,11 +44,11 @@ export default function HomePage() {
       description="Hatay gayrimenkul piyasasında deneyim ve güven."
       metrics={[
         {
-          value: "4+",          title: "Yıllık Deneyim",          description: "Sektörde uzmanlaşmış bilgi birikimi.",          imageSrc: "http://img.b2bpic.net/free-photo/cheerful-beautiful-middle-aged-gray-haired-female-architect-wearing-eyeglasses-smiling-gesturing-while-sitting-front-computer-feeling-happy-as-she-finished-working-big-project_344912-1638.jpg"},
+          value: "4+",          title: "Yıllık Deneyim",          description: "Sektörde uzmanlaşmış bilgi birikimi",          imageSrc: "http://img.b2bpic.net/free-photo/cheerful-beautiful-middle-aged-gray-haired-female-architect-wearing-eyeglasses-smiling-gesturing-while-sitting-front-computer-feeling-happy-as-she-finished-working-big-project_344912-1638.jpg"},
         {
-          value: "500+",          title: "Başarılı İşlem",          description: "Memnuniyet odaklı danışmanlık süreci.",          imageSrc: "http://img.b2bpic.net/free-photo/real-estate-agents-business-meeting_23-2147650184.jpg"},
+          value: "500+",          title: "Başarılı İşlem",          description: "Memnuniyet odaklı danışmanlık süreci",          imageSrc: "http://img.b2bpic.net/free-photo/real-estate-agents-business-meeting_23-2147650184.jpg"},
         {
-          value: "98%",          title: "Müşteri Memnuniyeti",          description: "Güveniniz bizim en büyük ödülümüz.",          imageSrc: "http://img.b2bpic.net/free-photo/arab-business-worker-chatting-with-coworker-using-smartphone_482257-78117.jpg"},
+          value: "98%",          title: "Müşteri Memnuniyeti",          description: "Güveniniz bizim en büyük ödülümüz",          imageSrc: "http://img.b2bpic.net/free-photo/arab-business-worker-chatting-with-coworker-using-smartphone_482257-78117.jpg"},
       ]}
       textAnimation="slide-up"
     />
@@ -94,6 +94,7 @@ export default function HomePage() {
           <TeamListCards
       tag="Ekibimiz"
       title="Uzman Danışman Kadrosu"
+      description="Gayrimenkul sektörünün öncü isimleri."
       groups={[
         {
           title: "Yönetim ve Danışmanlık",          members: [
