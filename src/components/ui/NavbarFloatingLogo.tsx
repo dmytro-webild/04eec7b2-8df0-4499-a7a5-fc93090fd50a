@@ -82,7 +82,7 @@ const NavbarFloatingLogo = ({ logo, logoImageSrc, navItems, ctaButton }: NavbarF
                     {navItems.map((item, index) => (
                       <div key={item.name}>
                         <a
-                          href={item.href}
+                          href={item.href} onClick={(e) => handleNavClick(e, item.href, () => setMenuOpen(false))}
                           onClick={(e) => handleNavClick(e, item.href, () => setMenuOpen(false))}
                           className="group flex items-center justify-between py-3 w-full"
                         >
