@@ -139,7 +139,7 @@ export default function HomePage() {
               imageSrc: "http://img.b2bpic.net/free-photo/pretty-excited-girl-cozy-sweater-joyfully-showing-thumb-up-gesture-blue-background_574295-3850.jpg",
             },
           ],
-          imageSrc: "https://storage.googleapis.com/webild/default/no-image.jpg?id=wyxzpn",
+          imageSrc: "https://storage.googleapis.com/webild/default/no-image.jpg?id=wyxzpn&_wi=1",
           imageAlt: "happy client portrait young man",
         },
       ]}
