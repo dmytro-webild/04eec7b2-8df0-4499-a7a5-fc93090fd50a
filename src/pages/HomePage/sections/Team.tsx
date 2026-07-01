@@ -10,19 +10,12 @@ export default function TeamSection(): React.JSX.Element {
     <div id="team" data-section="team">
         <SectionErrorBoundary name="team">
               <TeamListCards
-          tag="Ekibimiz"
-          title="Uzman Danışman Kadrosu"
-          description="Gayrimenkul sektörünün öncü isimleri."
-          groups={[
-            {
-              title: "Yönetim ve Danışmanlık",          members: [
-                {
-                  name: "NEXTGEN Realty",              role: "NeEkibi",              detail: "Hatay genelinde profesyonel çözüm ortağınız.",              imageSrc: "https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1782907051170-bqe7k763.png?_wi=2"},
-              ],
-            },
-          ]}
-          textAnimation="fade-blur"
-        />
+        tag="Ekibimiz"
+        title="Uzman Danışman Kadrosu"
+        description="Gayrimenkul sektörünün öncü isimleri."
+        groups={[{"title":"Gayrimenkul Ekibi","members":[{"detail":"Hatay genelinde profesyonel çözüm ortağınız.","role":"Gayrimenkul Danışmanı","name":"Özge Tahiroğlu"},{"role":"Gayrimenkul Danışmanı","detail":"Hatay genelinde profesyonel çözüm ortağınız.","name":"Mehmet Emin Nuh"}]}]}
+        textAnimation="fade-blur"
+      />
         </SectionErrorBoundary>
       </div>
   );
