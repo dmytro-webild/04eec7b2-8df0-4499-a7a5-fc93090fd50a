@@ -22,7 +22,7 @@ export default function Layout() {
 ];
 
   return (
-    <StyleProvider buttonVariant="magnetic" siteBackground="gridDots" heroBackground="gradientBars">
+    <StyleProvider buttonVariant="magnetic" siteBackground="aurora" heroBackground="gradientBars">
       <SiteBackgroundSlot />
       <SectionErrorBoundary name="navbar">
         <NavbarFloatingLogo
