@@ -108,10 +108,35 @@ const TeamInline = () => (
   </section>
 );
 
+const teamMembers = [
+  { name: 'Özge Tahiroğlu', role: 'Emlak Danışmanı' },
+  { name: 'Mehmet Emin Nuh', role: 'Emlak Danışmanı' }
+];
+
 export default function TeamSection() {
   return (
-    <div data-webild-section="team" id="team">
-      <TeamInline />
+    <div data-webild-section="team" id="team" className="py-24">
+      <div className="w-content-width mx-auto">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl font-bold mb-4">Uzman Danışman Kadrosu</h2>
+          <p className="text-accent text-lg">Size en iyi hizmeti sunmak için buradayız</p>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-4xl mx-auto">
+          {teamMembers.map((member, index) => (
+            <div key={index} className="card p-8 flex flex-col items-center text-center rounded-3xl shadow-lg border border-black/5 bg-white/50 backdrop-blur-sm">
+              <div className="w-64 h-64 bg-black/5 rounded-2xl mb-6 overflow-hidden flex flex-col items-center justify-center border-4 border-white shadow-inner relative group cursor-pointer hover:bg-black/10 transition-colors">
+                <svg className="w-12 h-12 text-black/20 mb-2 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+                <span className="text-black/50 text-sm font-medium">Görsel Eklemek İçin Tıklayın</span>
+                <span className="text-black/40 text-xs mt-1">Önerilen: 800x800px</span>
+              </div>
+              <h3 className="text-2xl font-bold mb-2">{member.name}</h3>
+              <p className="text-accent font-medium">{member.role}</p>
+            </div>
+          ))}
+        </div>
+      </div>
     </div>
   );
 }
