@@ -99,7 +99,7 @@ export default function HomePage() {
         {
           title: "Yönetim ve Danışmanlık",          members: [
             {
-              name: "NEXTGEN Realty",              role: "Gayrimenkul Ekibi",              detail: "Hatay genelinde profesyonel çözüm ortağınız.",              imageSrc: "https://storage.googleapis.com/webild/default/no-image.jpg?id=wyxzpn"},
+              name: "NEXTGEN Realty",              role: "Gayrimenkul Ekibi",              detail: "Hatay genelinde profesyonel çözüm ortağınız.",              imageSrc: "https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1782907051170-bqe7k763.png"},
           ],
         },
       ]}
