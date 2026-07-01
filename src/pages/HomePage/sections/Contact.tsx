@@ -10,14 +10,13 @@ export default function ContactSection(): React.JSX.Element {
     <div id="contact" data-section="contact">
         <SectionErrorBoundary name="contact">
               <ContactCta
-          tag="İletişim"
-          text="Antakya 75. Yıl Bulvarı'ndaki ofisimizden Hatay'ın her yerine hizmet veriyoruz. Bizimle iletişime geçin."
-          primaryButton={{
-            text: "WhatsApp'tan Yaz",        href: "https://wa.me/905"}}
-          secondaryButton={{
+        tag="İletişim"
+        text="Antakya 75. Yıl Bulvarı'ndaki ofisimizden Hatay'ın her yerine hizmet veriyoruz. Bizimle iletişime geçin."
+        primaryButton={{"href":"https://wa.me/905323829330","text":"WhatsApp'tan Yaz"}}
+        secondaryButton={{
             text: "Instagram'a Git",        href: "https://www.instagram.com/nextgenrealtytr/"}}
-          textAnimation="fade-blur"
-        />
+        textAnimation="fade-blur"
+      />
         </SectionErrorBoundary>
       </div>
   );
