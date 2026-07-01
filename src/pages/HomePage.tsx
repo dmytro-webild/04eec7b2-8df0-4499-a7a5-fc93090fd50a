@@ -21,7 +21,7 @@ export default function HomePage() {
         text: "Portföyü İncele",        href: "#features"}}
       secondaryButton={{
         text: "Bize Ulaşın",        href: "#contact"}}
-      imageSrc="https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1782908010901-bh6apcwo.png"
+      imageSrc="https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1782908434109-18g437zc.png"
       textAnimation="slide-up"
     />
     </SectionErrorBoundary>
