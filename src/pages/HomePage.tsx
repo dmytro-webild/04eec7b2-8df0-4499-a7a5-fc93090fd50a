@@ -1,37 +1,149 @@
-// AUTO-GENERATED shell by per-section-migrate.
-// Section bodies live in the sibling sections/ folder (one file per section).
-// Edit those section files directly. Non-block content (wrappers,
-// non-inlinable sections) is preserved inline; extracted section blocks
-// become component refs.
+import AboutText from '@/components/sections/about/AboutText';
+import ContactCta from '@/components/sections/contact/ContactCta';
+import FeaturesComparison from '@/components/sections/features/FeaturesComparison';
+import HeroSplit from '@/components/sections/hero/HeroSplit';
+import MetricsMediaCards from '@/components/sections/metrics/MetricsMediaCards';
+import PricingSplitCards from '@/components/sections/pricing/PricingSplitCards';
+import TeamListCards from '@/components/sections/team/TeamListCards';
+import TestimonialMarqueeCards from '@/components/sections/testimonial/TestimonialMarqueeCards';
+import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 
-import React from 'react';
-import HeroSection from './HomePage/sections/Hero';
-import AboutSection from './HomePage/sections/About';
-import MetricsSection from './HomePage/sections/Metrics';
-import FeaturesSection from './HomePage/sections/Features';
-import PricingSection from './HomePage/sections/Pricing';
-import TeamSection from './HomePage/sections/Team';
-import TestimonialsSection from './HomePage/sections/Testimonials';
-import ContactSection from './HomePage/sections/Contact';
-
-export default function HomePage(): React.JSX.Element {
+export default function HomePage() {
   return (
-<>
-  <HeroSection />
+    <>
+  <div id="hero" data-section="hero">
+    <SectionErrorBoundary name="hero">
+          <HeroSplit
+      tag="Hatay'ın Güvenilir Emlak Partneri"
+      title="Hatay'ın Güvenilir Gayrimenkul Danışmanı"
+      description="Antakya ve Defne başta olmak üzere Hatay genelinde satılık ve kiralık daire, iş yeri ve arsa çözümleri sunuyoruz. Güçlü portföyümüzle hayalinizdeki gayrimenkule güvenle ulaşın."
+      primaryButton={{
+        text: "Portföyü İncele",        href: "#features"}}
+      secondaryButton={{
+        text: "Bize Ulaşın",        href: "#contact"}}
+      imageSrc="https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1782908010901-bh6apcwo.png"
+      textAnimation="slide-up"
+    />
+    </SectionErrorBoundary>
+  </div>
 
-  <AboutSection />
+  <div id="about" data-section="about">
+    <SectionErrorBoundary name="about">
+          <AboutText
+      title="NEXTGEN Realty Hakkında"
+      textAnimation="fade-blur"
+    />
+    </SectionErrorBoundary>
+  </div>
 
-  <MetricsSection />
+  <div id="metrics" data-section="metrics">
+    <SectionErrorBoundary name="metrics">
+          <MetricsMediaCards
+      tag="Başarılarımız"
+      title="Sektördeki Gücümüz"
+      description="Hatay gayrimenkul piyasasında deneyim ve güven."
+      metrics={[
+        {
+          value: "4+",          title: "Yıllık Deneyim",          description: "Sektörde uzmanlaşmış bilgi birikimi",          imageSrc: "http://img.b2bpic.net/free-photo/cheerful-beautiful-middle-aged-gray-haired-female-architect-wearing-eyeglasses-smiling-gesturing-while-sitting-front-computer-feeling-happy-as-she-finished-working-big-project_344912-1638.jpg"},
+        {
+          value: "500+",          title: "Başarılı İşlem",          description: "Memnuniyet odaklı danışmanlık süreci",          imageSrc: "http://img.b2bpic.net/free-photo/real-estate-agents-business-meeting_23-2147650184.jpg"},
+        {
+          value: "98%",          title: "Müşteri Memnuniyeti",          description: "Güveniniz bizim en büyük ödülümüz",          imageSrc: "http://img.b2bpic.net/free-photo/arab-business-worker-chatting-with-coworker-using-smartphone_482257-78117.jpg"},
+      ]}
+      textAnimation="slide-up"
+    />
+    </SectionErrorBoundary>
+  </div>
 
-  <FeaturesSection />
+  <div id="features" data-section="features">
+    <SectionErrorBoundary name="features">
+          <FeaturesComparison
+      tag="Neden Biz?"
+      title="Avantajlarınız"
+      description="Profesyonel hizmet ve özel çözümler."
+      negativeItems={[
+        "Sıradan emlak ilanları",        "Yavaş geri dönüşler",        "Güvensiz süreçler"]}
+      positiveItems={[
+        "Antakya ve Defne uzmanlığı",        "Güvenilir kiracı seçimi",        "DASK Hediye Kampanyası",        "İşlek cadde dükkânları"]}
+      textAnimation="fade"
+    />
+    </SectionErrorBoundary>
+  </div>
 
-  <PricingSection />
+  <div id="pricing" data-section="pricing">
+    <SectionErrorBoundary name="pricing">
+          <PricingSplitCards
+      tag="Kampanyamız"
+      title="Evini Kirala, DASK Hediyeni Al"
+      description="Evini bizim aracılığımızla kiraya veren müşterilerimize özel."
+      plans={[
+        {
+          tag: "Popüler",          price: "Hediye",          period: "Kampanya",          description: "Güvenilir kiracı seçimi ve sigorta desteği.",          primaryButton: {
+            text: "Hemen Başvur",            href: "#contact"},
+          featuresTitle: "Neler Dahil?",          features: [
+            "Profesyonel danışmanlık",            "Kiracı doğrulama",            "DASK Sigortası Hediye",            "Sözleşme yönetimi"],
+        },
+      ]}
+      textAnimation="slide-up"
+    />
+    </SectionErrorBoundary>
+  </div>
 
-  <TeamSection />
+  <div id="team" data-section="team">
+    <SectionErrorBoundary name="team">
+          <TeamListCards
+      tag="Ekibimiz"
+      title="Uzman Danışman Kadrosu"
+      description="Gayrimenkul sektörünün öncü isimleri."
+      groups={[
+        {
+          title: "Yönetim ve Danışmanlık",          members: [
+            {
+              name: "NEXTGEN Realty",              role: "Gayrimenkul Ekibi",              detail: "Hatay genelinde profesyonel çözüm ortağınız.",              imageSrc: "https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1782907051170-bqe7k763.png?_wi=2"},
+          ],
+        },
+      ]}
+      textAnimation="fade-blur"
+    />
+    </SectionErrorBoundary>
+  </div>
 
-  <TestimonialsSection />
+  <div id="testimonials" data-section="testimonials">
+    <SectionErrorBoundary name="testimonials">
+          <TestimonialMarqueeCards
+      tag="Referanslarımız"
+      title="Müşterilerimiz Ne Diyor?"
+      description="Müşterilerimizin deneyimleri."
+      testimonials={[
+        {
+          name: "Ahmet K.",          role: "Ev Sahibi",          quote: "Yeni evimizi çok kısa sürede bulduk. Sürecin başından sonuna kadar bizimle ilgilendiler.",          imageSrc: "http://img.b2bpic.net/free-photo/receiving-keys-happy-couple-together-their-new-house-conception-moving_146671-16174.jpg"},
+        {
+          name: "Elif T.",          role: "Dükkân Sahibi",          quote: "Dükkân kiralama sürecimiz beklediğimizden çok daha hızlı tamamlandı. Bölgeye gerçekten hâkimler.",          imageSrc: "http://img.b2bpic.net/free-photo/multiracial-family-getting-home-consultation-choosig-colors-floor_1157-47964.jpg"},
+        {
+          name: "Mehmet A.",          role: "Yatırımcı",          quote: "Evim için güvenilir kiracı bulmaları en büyük avantaj oldu. DASK hediyesi de güzel bir jestti.",          imageSrc: "http://img.b2bpic.net/free-photo/happy-businesswoman-her-coworkers-clapping-hands-meeting-office_637285-207.jpg"},
+        {
+          name: "Seda Y.",          role: "Yatırımcı",          quote: "Antakya'da yatırım yapmak isteyen herkese tavsiye ederim. Portföyleri oldukça geniş.",          imageSrc: "http://img.b2bpic.net/free-photo/blond-businessman-happy-expression_1194-3864.jpg"},
+        {
+          name: "Murat D.",          role: "Alıcı",          quote: "İlk kez ev satın aldığımız için çok soru sorduk ama her aşamada sabırla yardımcı oldular.",          imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-handsome-man-looking-camera_23-2147891187.jpg"},
+      ]}
+      textAnimation="slide-up"
+    />
+    </SectionErrorBoundary>
+  </div>
 
-  <ContactSection />
+  <div id="contact" data-section="contact">
+    <SectionErrorBoundary name="contact">
+          <ContactCta
+      tag="İletişim"
+      text="Antakya 75. Yıl Bulvarı'ndaki ofisimizden Hatay'ın her yerine hizmet veriyoruz. Bizimle iletişime geçin."
+      primaryButton={{
+        text: "WhatsApp'tan Yaz",        href: "https://wa.me/905"}}
+      secondaryButton={{
+        text: "Instagram'a Git",        href: "https://www.instagram.com/nextgenrealtytr/"}}
+      textAnimation="fade-blur"
+    />
+    </SectionErrorBoundary>
+  </div>
     </>
   );
 }
