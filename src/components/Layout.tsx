@@ -43,6 +43,7 @@ export default function Layout() {
       <SectionErrorBoundary name="navbar">
         <NavbarFloatingLogo
       logo="NEXTGEN Realty"
+      logoImageSrc="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80"
       ctaButton={{
         text: "İletişime Geç",
         href: "#contact",
