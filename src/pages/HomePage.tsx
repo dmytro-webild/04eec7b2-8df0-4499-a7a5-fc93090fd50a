@@ -137,7 +137,7 @@ export default function HomePage() {
       tag="İletişim"
       text="Antakya 75. Yıl Bulvarı'ndaki ofisimizden Hatay'ın her yerine hizmet veriyoruz. Bizimle iletişime geçin."
       primaryButton={{
-        text: "WhatsApp'tan Yaz",        href: "https://wa.me/905xxxxxxxxx"}}
+        text: "WhatsApp'tan Yaz",        href: "https://wa.me/905"}}
       secondaryButton={{
         text: "Instagram'a Git",        href: "https://www.instagram.com/nextgenrealtytr/"}}
       textAnimation="fade-blur"
