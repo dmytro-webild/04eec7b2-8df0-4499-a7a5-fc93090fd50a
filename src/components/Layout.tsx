@@ -84,7 +84,7 @@ export default function Layout() {
         },
       ]}
       copyright="© 2024 NEXTGEN Realty. Tüm Hakları Saklıdır."
-      imageSrc="https://storage.googleapis.com/webild/default/no-image.jpg?id=wyxzpn"
+      imageSrc="https://storage.googleapis.com/webild/default/no-image.jpg?id=wyxzpn&_wi=2"
       links={[
         {
           label: "Gizlilik Politikası",
