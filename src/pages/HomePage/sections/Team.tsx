@@ -109,9 +109,9 @@ const TeamInline = () => (
 );
 
 const teamMembers = [
-  { name: 'Özge Tahiroğlu', role: 'Emlak Danışmanı', phone: '0532 382 93 30' },
-  { name: 'Mehmet Emin Nuh', role: 'Emlak Danışmanı', phone: '0533 544 35 96' },
-  { name: 'Emlak Danışmanı', role: 'Emlak Danışmanı', phone: '0533 192 03 25' }
+  { name: 'Özge Tahiroğlu', phone: '0532 382 93 30', image: 'https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1784027799371-menvs12g.png' },
+  { name: 'Mehmet Emin Nuh', phone: '0533 544 35 96', image: 'https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1784027799373-6ebfgn7r.png' },
+  { name: '', phone: '0533 192 03 25', image: 'https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1784027799374-2vv1y63l.png' }
 ];
 
 export default function TeamSection() {
@@ -126,14 +126,19 @@ export default function TeamSection() {
           {teamMembers.map((member, index) => (
             <div key={index} className="card p-8 flex flex-col items-center text-center rounded-3xl shadow-lg border border-black/5 bg-white/50 backdrop-blur-sm">
               <div className="w-full aspect-square max-w-[256px] bg-black/5 rounded-2xl mb-6 overflow-hidden flex flex-col items-center justify-center border-4 border-white shadow-inner relative group cursor-pointer hover:bg-black/10 transition-colors">
-                <svg className="w-12 h-12 text-black/20 mb-2 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                </svg>
-                <span className="text-black/50 text-sm font-medium">Görsel Eklemek İçin Tıklayın</span>
-                <span className="text-black/40 text-xs mt-1">Önerilen: 800x800px</span>
+                {member.image ? (
+                  <img src={member.image} alt={member.name} className="w-full h-full object-cover" />
+                ) : (
+                  <>
+                    <svg className="w-12 h-12 text-black/20 mb-2 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                    </svg>
+                    <span className="text-black/50 text-sm font-medium">Görsel Eklemek İçin Tıklayın</span>
+                    <span className="text-black/40 text-xs mt-1">Önerilen: 800x800px</span>
+                  </>
+                )}
               </div>
-              <h3 className="text-2xl font-bold mb-2">{member.name}</h3>
-              <p className="text-accent font-medium mb-4">{member.role}</p>
+              {member.name && <h3 className="text-2xl font-bold mb-4">{member.name}</h3>}
               <a href={`tel:${member.phone.replace(/\\s+/g, '')}`} className="flex items-center justify-center gap-2 text-foreground hover:text-primary-cta transition-colors mt-auto">
                 <Phone className="w-5 h-5" />
                 <span className="font-medium">{member.phone}</span>
