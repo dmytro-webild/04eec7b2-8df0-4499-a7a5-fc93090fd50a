@@ -109,9 +109,9 @@ const TeamInline = () => (
 );
 
 const teamMembers = [
-  { name: 'Özge Tahiroğlu', phone: '0532 382 93 30', image: 'https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1784027799371-menvs12g.png' },
-  { name: 'Mehmet Emin Nuh', phone: '0533 544 35 96', image: 'https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1784027799373-6ebfgn7r.png' },
-  { name: '', phone: '0533 192 03 25', image: 'https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1784027799374-2vv1y63l.png' }
+  { name: 'Özge Tahiroğlu', title: 'Nextgen Kurucusu', phone: '0532 382 93 30', image: 'https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1784027799371-menvs12g.png' },
+  { name: 'Mehmet Emin Nuh', title: 'Emlak Danışmanı', phone: '0533 544 35 96', image: 'https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1784027799373-6ebfgn7r.png' },
+  { name: 'Cüneyt Kurtoğlu', title: 'Emlak Danışmanı', phone: '0533 192 03 25', image: 'https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1784027799374-2vv1y63l.png' }
 ];
 
 export default function TeamSection() {
@@ -138,7 +138,8 @@ export default function TeamSection() {
                   </>
                 )}
               </div>
-              {member.name && <h3 className="text-2xl font-bold mb-4">{member.name}</h3>}
+              {member.name && <h3 className="text-2xl font-bold mb-1">{member.name}</h3>}
+              {member.title && <p className="text-accent text-sm font-medium mb-4 uppercase tracking-wider">{member.title}</p>}
               <a href={`tel:${member.phone.replace(/\\s+/g, '')}`} className="flex items-center justify-center gap-2 text-foreground hover:text-primary-cta transition-colors mt-auto">
                 <Phone className="w-5 h-5" />
                 <span className="font-medium">{member.phone}</span>
