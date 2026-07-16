@@ -66,7 +66,7 @@ export default function Layout() {
     "name": "Referanslar",    "href": "#testimonials"
   },
   {
-    "name": "İletişim",    "href": "#contact"
+    "name": "İletişim",    "href": "#team"
   }
 ];
 
