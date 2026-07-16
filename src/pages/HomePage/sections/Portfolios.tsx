@@ -169,10 +169,10 @@ export default function PortfoliosSection() {
         </div>
 
         <div className="flex flex-col gap-24">
-           <CategoryBlock title="Satılık Daireler" items={satilikDaireler} />
-           <CategoryBlock title="Kiralık Daireler" items={kiralikDaireler} />
-           <CategoryBlock title="Satılık Arsalar" items={satilikArsalar} />
-           <CategoryBlock title="Kiralık Dükkanlar" items={kiralikDukkanlar} />
+           <CategoryBlock title="Satılık Daireler" items={satilikDaireler.slice(0, 4)} />
+           <CategoryBlock title="Kiralık Daireler" items={kiralikDaireler.slice(0, 6)} />
+           <CategoryBlock title="Satılık Arsalar" items={satilikArsalar.slice(0, 4)} />
+           <CategoryBlock title="Kiralık Dükkanlar" items={kiralikDukkanlar.slice(0, 4)} />
         </div>
       </div>
     </section>
