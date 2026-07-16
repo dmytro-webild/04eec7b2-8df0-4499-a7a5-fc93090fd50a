@@ -109,7 +109,7 @@ const TeamInline = () => (
 );
 
 const teamMembers = [
-  { name: 'Özge Tahiroğlu', title: 'Nextgen Kurucusu', phone: '0532 382 93 30', image: 'https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1784027799371-menvs12g.png' },
+  { name: 'Özge Okyay', title: 'Nextgen Kurucusu', phone: '0532 382 93 30', image: 'https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1784027799371-menvs12g.png' },
   { name: 'Mehmet Emin Nuh', title: 'Emlak Danışmanı', phone: '0533 544 35 96', image: 'https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1784027799373-6ebfgn7r.png' },
   { name: 'Cüneyt Kurtoğlu', title: 'Emlak Danışmanı', phone: '0533 192 03 25', image: 'https://storage.googleapis.com/webild/users/user_3E2arOFG4Htirl9TNQlD6gQE12O/uploaded-1784027799374-2vv1y63l.png' }
 ];
