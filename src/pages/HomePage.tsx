@@ -15,10 +15,12 @@ import TestimonialsSection from './HomePage/sections/Testimonials';
 import ContactSection from './HomePage/sections/Contact';
 
 
-import FaqSection from './HomePage/sections/Faq';export default function HomePage(): React.JSX.Element {
+import FaqSection from './HomePage/sections/Faq';
+import PortfoliosSection from './HomePage/sections/Portfolios';export default function HomePage(): React.JSX.Element {
   return (
 <>
   <HeroSection />
+      <PortfoliosSection />
 
   <AboutSection />
 
