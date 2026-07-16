@@ -15,8 +15,8 @@ import TestimonialsSection from './HomePage/sections/Testimonials';
 
 
 import FaqSection from './HomePage/sections/Faq';
-import PortfoliosSection from './HomePage/sections/Portfolios';
-import ContactMapSection from './HomePage/sections/ContactMap';export default function HomePage(): React.JSX.Element {
+import ContactMapSection from './HomePage/sections/ContactMap';
+import PortfoliosSection from './HomePage/sections/Portfolios';export default function HomePage(): React.JSX.Element {
   return (
 <>
   <HeroSection />
