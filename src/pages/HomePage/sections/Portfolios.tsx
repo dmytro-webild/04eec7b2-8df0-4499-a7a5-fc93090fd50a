@@ -119,61 +119,152 @@ const kiralikDukkanlar = [
   })
 ];
 
-function PortfolioCard({ item }: { item: any }) {
+const categories = [
+  { id: 'satilik-daireler', title: 'Satılık Daireler', data: satilikDaireler },
+  { id: 'kiralik-daireler', title: 'Kiralık Daireler', data: kiralikDaireler },
+  { id: 'satilik-arsalar', title: 'Satılık Arsalar', data: satilikArsalar },
+  { id: 'kiralik-dukkanlar', title: 'Kiralık Dükkanlar', data: kiralikDukkanlar },
+];
+
+const CategorySlider = ({ category }: { category: any }) => {
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const [canScrollLeft, setCanScrollLeft] = useState(false);
+  const [canScrollRight, setCanScrollRight] = useState(true);
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  const checkScroll = () => {
+    if (scrollRef.current) {
+      const { scrollLeft, scrollWidth, clientWidth } = scrollRef.current;
+      setCanScrollLeft(scrollLeft > 0);
+      setCanScrollRight(Math.ceil(scrollLeft + clientWidth) < scrollWidth);
+      
+      const itemWidth = scrollWidth / category.data.length;
+      const newIndex = Math.round(scrollLeft / itemWidth);
+      setActiveIndex(Math.min(newIndex, category.data.length - 1));
+    }
+  };
+
+  useEffect(() => {
+    checkScroll();
+    window.addEventListener('resize', checkScroll);
+    return () => window.removeEventListener('resize', checkScroll);
+  }, [category.data.length]);
+
+  const scroll = (direction: 'left' | 'right') => {
+    if (scrollRef.current) {
+      const { clientWidth } = scrollRef.current;
+      const scrollAmount = direction === 'left' ? -clientWidth : clientWidth;
+      scrollRef.current.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+    }
+  };
+
   return (
-    <div className="card group flex flex-col overflow-hidden rounded-xl transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
-      <div className="relative aspect-[4/3] overflow-hidden">
-        <ImageOrVideo imageSrc={item.imageSrc} className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
-        <div className="absolute top-4 right-4 rounded-full bg-background/90 px-3 py-1 text-sm font-semibold text-foreground backdrop-blur-sm shadow-sm">
-          {item.price}
+    <div className="space-y-6 relative group">
+      <div className="flex items-center justify-between border-b border-foreground/10 pb-4">
+        <h3 className="text-2xl font-bold text-foreground">
+          {category.title}
+        </h3>
+        <div className="flex items-center gap-2">
+          <button 
+            onClick={() => scroll('left')}
+            disabled={!canScrollLeft}
+            className="p-2 rounded-full bg-card border border-foreground/10 text-foreground disabled:opacity-50 disabled:cursor-not-allowed hover:bg-accent/10 transition-colors"
+            aria-label="Önceki"
+          >
+            <ChevronLeft className="w-5 h-5" />
+          </button>
+          <button 
+            onClick={() => scroll('right')}
+            disabled={!canScrollRight}
+            className="p-2 rounded-full bg-card border border-foreground/10 text-foreground disabled:opacity-50 disabled:cursor-not-allowed hover:bg-accent/10 transition-colors"
+            aria-label="Sonraki"
+          >
+            <ChevronRight className="w-5 h-5" />
+          </button>
         </div>
       </div>
-      <div className="flex flex-1 flex-col p-6">
-        <h4 className="mb-2 text-xl font-bold text-foreground">{item.title}</h4>
-        <p className="mb-4 text-sm text-accent line-clamp-2">{item.description}</p>
-        
-        <div className="mb-6 mt-auto grid grid-cols-2 gap-y-3 text-sm text-foreground/80">
-          <div className="flex items-center gap-2"><MapPin className="h-4 w-4 text-primary-cta" /> <span className="truncate">{item.district}, {item.neighborhood}</span></div>
-          <div className="flex items-center gap-2"><Maximize className="h-4 w-4 text-primary-cta" /> <span>{item.sqm} m²</span></div>
-          {item.rooms && <div className="flex items-center gap-2"><Home className="h-4 w-4 text-primary-cta" /> <span>{item.rooms}</span></div>}
-        </div>
 
-        <div className="flex flex-col gap-3 sm:flex-row mt-auto pt-4 border-t border-foreground/10">
-          <Button text="Detayları İncele" variant="secondary" className="flex-1 justify-center text-xs py-2" />
-          <Button text="WhatsApp ile Bilgi Al" variant="primary" className="flex-1 justify-center text-xs py-2" onClick={() => window.open(`https://wa.me/905323829330?text=Merhaba, ${item.title} ilanı hakkında bilgi almak istiyorum.`, '_blank')} />
-        </div>
+      <div 
+        ref={scrollRef}
+        onScroll={checkScroll}
+        className="flex overflow-x-auto snap-x snap-mandatory gap-6 pb-4 hide-scrollbar"
+        style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+      >
+        <style dangerouslySetInnerHTML={{__html: `
+          .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+          }
+        `}} />
+        {category.data.map((item: any) => (
+          <div 
+            key={item.id} 
+            className="snap-start shrink-0 w-[85vw] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] xl:w-[calc(25%-18px)]"
+          >
+            <div className="card group overflow-hidden flex flex-col h-full">
+              <div className="relative aspect-[4/3] overflow-hidden">
+                <ImageOrVideo 
+                  imageSrc={item.imageSrc} 
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" 
+                />
+                <div className="absolute top-4 right-4 bg-background/90 backdrop-blur-sm px-3 py-1.5 rounded-full text-sm font-semibold text-foreground shadow-sm">
+                  {item.price}
+                </div>
+              </div>
+              <div className="p-6 flex flex-col flex-grow">
+                <h4 className="text-xl font-bold text-foreground mb-2 line-clamp-1">{item.title}</h4>
+                <p className="text-sm text-accent mb-4 line-clamp-2 flex-grow">{item.description}</p>
+                
+                <div className="grid grid-cols-2 gap-4 py-4 border-t border-foreground/10 mt-auto">
+                  <div className="flex items-center gap-2 text-sm text-accent">
+                    <MapPin className="w-4 h-4 text-primary-cta" />
+                    <span className="truncate">{item.district}, {item.neighborhood}</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-sm text-accent">
+                    <Maximize className="w-4 h-4 text-primary-cta" />
+                    <span>{item.sqm} m²</span>
+                  </div>
+                  {item.rooms && (
+                    <div className="flex items-center gap-2 text-sm text-accent col-span-2">
+                      <Home className="w-4 h-4 text-primary-cta" />
+                      <span>{item.rooms}</span>
+                    </div>
+                  )}
+                </div>
+              </div>
+            </div>
+          </div>
+        ))}
       </div>
-    </div>
-  );
-}
-
-function CategoryBlock({ title, items }: { title: string, items: any[] }) {
-  return (
-    <div>
-      <h3 className="mb-8 text-2xl font-bold text-foreground border-b border-foreground/10 pb-4">{title}</h3>
-      <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-        {items.map((item, idx) => (
-          <PortfolioCard key={idx} item={item} />
+      
+      <div className="flex justify-center gap-2 mt-2">
+        {Array.from({ length: category.data.length }).map((_, i) => (
+          <div 
+            key={i} 
+            className={`h-2 rounded-full transition-all duration-300 ${activeIndex === i ? 'bg-primary-cta w-6' : 'bg-foreground/20 w-2'}`}
+          />
         ))}
       </div>
     </div>
   );
-}
+};
 
 export default function PortfoliosSection() {
   return (
     <section id="portfolios" data-webild-section="portfolios" className="relative w-full py-24 bg-background">
       <div className="w-content-width mx-auto">
-        <div className="mb-16 text-center">
-          <TextAnimation text="Portföylerimiz" variant="slide-up" tag="h2" className="text-4xl font-bold text-foreground md:text-5xl" gradientText={false} />
-          <p className="mt-4 text-lg text-accent">Size en uygun gayrimenkulü keşfedin</p>
+        <div className="text-center mb-16">
+          <TextAnimation variant="slide-up" tag="h2" gradientText={false} className="text-4xl md:text-5xl font-bold text-foreground mb-6" text="İlan Galerisi" />
+          <TextAnimation variant="fade-blur" tag="p" gradientText={false} className="text-lg text-accent max-w-2xl mx-auto" text="Size en uygun gayrimenkulü keşfedin" />
         </div>
 
-        <div className="flex flex-col gap-24">
-           <CategoryBlock title="Satılık Daireler" items={satilikDaireler.slice(0, 4)} />
-           <CategoryBlock title="Kiralık Daireler" items={kiralikDaireler.slice(0, 6)} />
-           <CategoryBlock title="Satılık Arsalar" items={satilikArsalar.slice(0, 4)} />
-           <CategoryBlock title="Kiralık Dükkanlar" items={kiralikDukkanlar.slice(0, 4)} />
+        <div className="space-y-24">
+          {categories.map((category) => (
+            <CategorySlider key={category.id} category={category} />
+          ))}
+        </div>
+
+        <div className="mt-16 text-center">
+          <Button text="Tüm İlanları Gör" variant="secondary" />
         </div>
       </div>
     </section>
