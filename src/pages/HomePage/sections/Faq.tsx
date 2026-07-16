@@ -14,13 +14,11 @@ export default function FaqSection() {
             className="text-4xl md:text-5xl font-bold text-[#D4AF37] mb-6"
             gradientText={false}
           />
-          <TextAnimation
-            text="Gayrimenkul alım, satım ve kiralama süreçleriyle ilgili en çok merak edilen soruların cevaplarını burada bulabilirsiniz. Farklı bir sorunuz varsa bizimle dilediğiniz zaman iletişime geçebilirsiniz."
-            variant="slide-up"
-            tag="p"
-            className="text-lg text-white/80 max-w-3xl mx-auto"
-            gradientText={false}
-          />
+          <ScrollReveal variant="slide-up" delay={0.1}>
+            <p className="text-lg text-white/80 max-w-3xl mx-auto">
+              Gayrimenkul alım, satım ve kiralama süreçleriyle ilgili en çok merak edilen soruların cevaplarını burada bulabilirsiniz. Farklı bir sorunuz varsa bizimle dilediğiniz zaman iletişime geçebilirsiniz.
+            </p>
+          </ScrollReveal>
         </div>
         <ScrollReveal variant="slide-up">
           <div className="max-w-3xl mx-auto text-white [&_.text-foreground]:!text-white [&_.text-accent]:!text-white/80 [&_button]:!text-white hover:[&_button]:!text-[#D4AF37] [&_svg]:!text-[#D4AF37] [&_.border-border]:!border-[#D4AF37]/30">
@@ -39,7 +37,7 @@ export default function FaqSection() {
               },
               {
                 title: "DASK yaptırmak zorunlu mudur?",
-                content: "Evet. DASK (Zorunlu Deprem Sigortası), Türkiye'de konutlar için yasal olarak zorunludur. NEXTGEN EMLAK olarak, kampanyamız kapsamında evini bizim aracılığımızla kiraya veren müşterilerimize DASK sigortasını hediye ediyoruz."
+                content: "Evet. DASK (Zorunlu Deprem Sigortası), Türkiye'de konutlar için yasal olarak zorunludur. NEXTGEN EMLAK olarak kampanyamız kapsamında evini bizim aracılığımızla kiraya veren müşterilerimize DASK sigortasını hediye ediyoruz."
               },
               {
                 title: "Tapu masraflarını kim öder?",
