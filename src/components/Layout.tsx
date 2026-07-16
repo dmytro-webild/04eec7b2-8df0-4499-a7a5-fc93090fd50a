@@ -52,7 +52,7 @@ export default function Layout() {
         {
           title: "Sosyal Medya",          items: [
             {
-              label: "Instagram",              href: "https://www.instagram.com/nextgenrealtytr/"},
+              label: "Instagram",              href: "https://www.instagram.com/nextgenrealtytr?igsh=cXMwYzhlbjJwMnBo&utm_source=qr"},
           ],
         },
       ]}
