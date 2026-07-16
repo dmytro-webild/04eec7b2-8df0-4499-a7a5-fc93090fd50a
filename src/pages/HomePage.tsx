@@ -12,11 +12,11 @@ import FeaturesSection from './HomePage/sections/Features';
 import PricingSection from './HomePage/sections/Pricing';
 import TeamSection from './HomePage/sections/Team';
 import TestimonialsSection from './HomePage/sections/Testimonials';
-import ContactSection from './HomePage/sections/Contact';
 
 
 import FaqSection from './HomePage/sections/Faq';
-import PortfoliosSection from './HomePage/sections/Portfolios';export default function HomePage(): React.JSX.Element {
+import PortfoliosSection from './HomePage/sections/Portfolios';
+import ContactMapSection from './HomePage/sections/ContactMap';export default function HomePage(): React.JSX.Element {
   return (
 <>
   <HeroSection />
@@ -35,7 +35,7 @@ import PortfoliosSection from './HomePage/sections/Portfolios';export default fu
   <TestimonialsSection />
       <FaqSection />
 
-  <ContactSection />
+      <ContactMapSection />
     </>
   );
 }
