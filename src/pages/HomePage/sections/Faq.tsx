@@ -23,7 +23,7 @@ export default function FaqSection() {
           />
         </div>
         <ScrollReveal variant="slide-up">
-          <div className="max-w-3xl mx-auto [&_.card]:bg-[#111111] [&_.card]:border-[#D4AF37]/30 [&_.card]:text-white [&_button]:text-[#D4AF37]">
+          <div className="max-w-3xl mx-auto text-white [&_.text-foreground]:!text-white [&_.text-accent]:!text-white/80 [&_button]:!text-white hover:[&_button]:!text-[#D4AF37] [&_svg]:!text-[#D4AF37] [&_.border-border]:!border-[#D4AF37]/30">
             <Accordion items={[
               {
                 title: "Komisyon oranınız nedir?",
