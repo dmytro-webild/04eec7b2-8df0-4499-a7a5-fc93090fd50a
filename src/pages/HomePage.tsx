@@ -13,28 +13,20 @@ import PricingSection from './HomePage/sections/Pricing';
 import TeamSection from './HomePage/sections/Team';
 import TestimonialsSection from './HomePage/sections/Testimonials';
 
-
-import FaqSection from './HomePage/sections/Faq';
 import ContactMapSection from './HomePage/sections/ContactMap';
-import PortfoliosSection from './HomePage/sections/Portfolios';export default function HomePage(): React.JSX.Element {
+import PortfoliosSection from './HomePage/sections/Portfolios';
+
+export default function HomePage(): React.JSX.Element {
   return (
-<>
-  <HeroSection />
+    <>
+      <HeroSection />
       <PortfoliosSection />
-
-  <AboutSection />
-
-  <MetricsSection />
-
-  <FeaturesSection />
-
-  <PricingSection />
-
-  <TeamSection />
-
-  <TestimonialsSection />
-      <FaqSection />
-
+      <AboutSection />
+      <MetricsSection />
+      <FeaturesSection />
+      <PricingSection />
+      <TeamSection />
+      <TestimonialsSection />
       <ContactMapSection />
     </>
   );
