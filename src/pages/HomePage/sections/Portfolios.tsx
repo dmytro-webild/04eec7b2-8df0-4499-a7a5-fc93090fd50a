@@ -1,4 +1,5 @@
-import { MapPin, Maximize, Home } from 'lucide-react';
+import { useState, useEffect, useRef } from 'react';
+import { MapPin, Maximize, Home, ChevronLeft, ChevronRight } from 'lucide-react';
 import Button from '@/components/ui/Button';
 import ImageOrVideo from '@/components/ui/ImageOrVideo';
 import TextAnimation from '@/components/ui/TextAnimation';
@@ -34,7 +35,7 @@ const satilikDaireler = [
     price: '2.100.000 ₺',
     description: 'Ulaşıma yakın, masrafsız, hemen taşınmaya hazır ara kat daire.'
   },
-  ...generateData(3, {
+  ...generateData(2, {
     idPrefix: 'sd-gen',
     imageSrc: 'http://img.b2bpic.net/free-photo/middle-aged-businesswoman-smiling_1262-21181.jpg',
     title: 'Yatırımlık Daire',
@@ -59,7 +60,7 @@ const kiralikDaireler = [
     price: '12.000 ₺ / Ay',
     description: 'Üniversiteye yakın, full eşyalı, masrafsız kiralık daire.'
   },
-  ...generateData(14, {
+  ...generateData(5, {
     idPrefix: 'kd-gen',
     imageSrc: 'http://img.b2bpic.net/free-photo/cheerful-handsome-businessman_1262-21003.jpg',
     title: 'Geniş Aile Tipi Daire',
@@ -83,7 +84,7 @@ const satilikArsalar = [
     price: '1.500.000 ₺',
     description: 'Yola cepheli, altyapı sorunu olmayan yatırımlık arsa.'
   },
-  ...generateData(4, {
+  ...generateData(3, {
     idPrefix: 'sa-gen',
     imageSrc: 'http://img.b2bpic.net/free-photo/portrait-happy-showroom-agent-shaking-hands-with-clients-after-closing-deal_482257-124430.jpg',
     title: 'Ticari İmarlı Arsa',
@@ -106,7 +107,7 @@ const kiralikDukkanlar = [
     price: '35.000 ₺ / Ay',
     description: 'Yaya trafiğinin yoğun olduğu bölgede, geniş vitrinli kiralık dükkan.'
   },
-  ...generateData(9, {
+  ...generateData(3, {
     idPrefix: 'kdk-gen',
     imageSrc: 'http://img.b2bpic.net/free-photo/businessman-with-tablet_1098-135.jpg',
     title: 'Köşe Başı Mağaza',
